@@ -1,9 +1,11 @@
-﻿using System;
+﻿using System.Globalization;
+using System;
 using System.IO;
 using Tyuiu.BochantsevAV.Sprint5.Task0.V13.Lib;
 namespace Tyuiu.BochantsevAV.Sprint5.Task0.V13
 {
     internal class Program
+
     {
         static void Main(string[] args)
         {

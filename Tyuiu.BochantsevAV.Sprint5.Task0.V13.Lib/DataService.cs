@@ -10,7 +10,7 @@ namespace Tyuiu.BochantsevAV.Sprint5.Task0.V13.Lib
         public string SaveToFileTextData(int x)
         {
             string path = Path.Combine(
-                Directory.GetCurrentDirectory(),
+              Path.GetTempPath(),
                 "OutPutFileTask0.txt");
 
             double z = -1.4 * Math.Pow(x, 3)
@@ -20,8 +20,9 @@ namespace Tyuiu.BochantsevAV.Sprint5.Task0.V13.Lib
             z = Math.Round(z, 3);
 
             File.WriteAllText(
-                path,
-                Convert.ToString(z, CultureInfo.InvariantCulture));
+              path,
+                   z.ToString("F3", new CultureInfo("ru-RU"))
+                   );
 
             return path;
         }
