@@ -14,7 +14,7 @@ namespace Tyuiu.BochantsevAV.Sprint5.Task7.V5.Test
             string path = Path.Combine(Path.GetTempPath(), "InPutDataFileTask7V5.txt");
             File.WriteAllText(path, "Hello, Мир! Это Is My First Program.");
 
-            string expected = ", Мир! Это    .";
+            string expected = ", Мир! Это.";
 
             string result = ds.LoadDataAndSave(path);
 
