@@ -30,7 +30,7 @@ namespace Tyuiu.BochantsevAV.Sprint5.Task1.V25
             Console.WriteLine("* Результат сохранить в файл OutPutFileTask1.txt.                         *");
             Console.WriteLine("* Вывести результат на консоль в виде таблицы.                            *");
             Console.WriteLine("* Округлить значения до двух знаков после запятой.                        *");
-            Console.WriteLine("**************************************************************************");
+            Console.WriteLine("***************************************************************************");
 
 
             Console.WriteLine();
