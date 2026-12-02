@@ -32,9 +32,8 @@ namespace Tyuiu.BochantsevAV.Sprint5.Task1.V25.Lib
 
                 y = Math.Round(y, 2);
 
-                result += x.ToString() + "\t" +
-                    y.ToString("F2", CultureInfo.GetCultureInfo("ru-RU"))
-                    + Environment.NewLine;
+                result += y.ToString("0.##", CultureInfo.GetCultureInfo("ru-RU"))
+     + Environment.NewLine;
             }
 
             File.WriteAllText(path, result);
